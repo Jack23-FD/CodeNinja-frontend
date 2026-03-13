@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 99, 102, 241;
+    --primary-foreground: 255, 255, 255;
+    --background: 248, 250, 252;
+    --foreground: 15, 23, 42;
+    --card: 255, 255, 255;
+    --card-foreground: 15, 23, 42;
+    --accent: 241, 245, 249;
+    --accent-foreground: 15, 23, 42;
+    --border: 226, 232, 240;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased selection:bg-indigo-100 selection:text-indigo-900;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-xl rounded-2xl;
+  }
+  
+  .glass-sidebar {
+    @apply bg-slate-900/90 backdrop-blur-xl border-r border-slate-800;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition-all duration-200 shadow-md hover:shadow-lg active:scale-95;
+  }
+
+  .nav-link {
+    @apply flex items-center gap-3 px-4 py-3 text-slate-400 hover:text-white hover:bg-white/10 rounded-xl transition-all duration-200;
+  }
+
+  .nav-link-active {
+    @apply flex items-center gap-3 px-4 py-3 text-white bg-indigo-600/20 border-l-4 border-indigo-500 rounded-lg transition-all duration-200;
+  }
+}
